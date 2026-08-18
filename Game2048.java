@@ -27,14 +27,14 @@ public class Game2048 extends JPanel {
     // ---------- Tile ----------
     static class Tile {
         int value;
-        int row, col;               // authoritative logical position
-        int targetRow, targetCol;   // where this tile is headed this move
-        int pendingValue;           // value to apply once merge completes
-        boolean willMerge = false;  // this tile will double in value after sliding
-        boolean justMerged = false; // currently playing the merge "pop" animation
-        boolean isNew = false;      // currently playing the spawn "grow" animation
-        double animRow, animCol;    // interpolated render position
-        double scale = 1.0;         // render scale (for pop / grow effects)
+        int row, col;               
+        int targetRow, targetCol;   
+        int pendingValue;          
+        boolean willMerge = false;  
+        boolean justMerged = false; 
+        boolean isNew = false;      
+        double animRow, animCol;    
+        double scale = 1.0;         
 
         Tile(int value, int row, int col) {
             this.value = value;
