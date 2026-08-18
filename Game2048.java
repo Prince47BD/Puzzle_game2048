@@ -11,7 +11,7 @@ import java.util.Random;
 
 public class Game2048 extends JPanel {
 
-    // ---------- Constants ----------
+
     static final int SIZE = 4;
     static final int TILE_SIZE = 100;
     static final int MARGIN = 15;
@@ -50,7 +50,7 @@ public class Game2048 extends JPanel {
         }
     }
 
-    // ---------- Undo snapshot ----------
+    
     static class Snapshot {
         List<Tile> tiles;
         int score;
@@ -62,7 +62,7 @@ public class Game2048 extends JPanel {
         }
     }
 
-    // ---------- State ----------
+    
     List<Tile> tiles = new ArrayList<>();
     List<Tile> pendingRemove = new ArrayList<>();
     Deque<Snapshot> undoStack = new ArrayDeque<>();
